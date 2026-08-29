@@ -29,11 +29,12 @@
 ```
 啟動完成後，API 伺服器將監聽本機的 `http://localhost:8080`。
 
-### 使用 Docker 啟動 (選用)
-如果您偏好使用 Docker，專案也已備妥 `Dockerfile` 與 `docker-compose.yml`，可一鍵啟動：
+### 3. 使用 Docker 啟動
+如果您的環境已安裝 Docker，專案也已備妥 `Dockerfile` 與 `docker-compose.yml`，可一鍵編譯並啟動：
 ```bash
 docker compose up --build
 ```
+啟動後，API 伺服器同樣會運行在 `http://localhost:8080`。
 
 ---
 
